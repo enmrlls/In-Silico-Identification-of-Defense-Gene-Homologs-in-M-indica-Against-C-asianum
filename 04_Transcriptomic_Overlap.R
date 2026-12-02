@@ -1,5 +1,5 @@
 # ==============================================================================
-# 03_Transcriptomic_Overlap.R
+# 04_Transcriptomic_Overlap.R
 # Description: Maps candidate genes to LOC IDs and finds overlap with the 
 #              Liu et al. 2025 C. siamense DEG lists (Tables S4/S5).
 # Inputs: Table1_FINAL_with_class.tsv, feature_table.txt, 12864_2025_11631_MOESM1_ESM.xlsx

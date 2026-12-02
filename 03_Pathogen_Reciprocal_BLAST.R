@@ -1,5 +1,5 @@
 # ==============================================================================
-# 02_Pathogen_Reciprocal_BLAST.R
+# 03_Pathogen_Reciprocal_BLAST.R
 # Description: Extracts PCWDEs and effectors from the C. asianum genome, then 
 #              performs a reciprocal BLASTp against the Mango GH candidates.
 # Inputs: GCA_009806415.1_ASM980641v1_protein.faa, GCA_009806415.1_ASM980641v1_genomic.gff, GH_candidates.faa

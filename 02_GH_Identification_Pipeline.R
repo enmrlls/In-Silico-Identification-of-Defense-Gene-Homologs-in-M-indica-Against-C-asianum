@@ -1,5 +1,5 @@
 # ==============================================================================
-# 01_GH_Identification_Pipeline.R
+# 02_GH_Identification_Pipeline.R
 # Description: Identifies GH candidates, validates domains via InterProScan,
 #              removes false positives, assigns subclasses, and prepares 
 #              files for MEGA 12.
